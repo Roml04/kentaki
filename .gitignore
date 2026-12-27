@@ -1,0 +1,6 @@
+.env
+data/
+workshop-mods/
+*.zip
+*.tar
+*.tar.gz
